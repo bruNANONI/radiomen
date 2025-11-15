@@ -1,0 +1,25 @@
+{
+    "name": "Selena Gallagher",
+    "age": 108,
+    "address": {
+        "street": "Danielle Drive",
+        "city": "North Linda",
+        "state": "Pennsylvania",
+        "zip": "25906"
+    },
+    "contact": {
+        "phone": "896-465-5812",
+        "servicePhone": "800045714"
+    },
+    "birthday": "1917-03-06",
+    "ip": "188.104.179.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Case claim movement appear lead. Something wife impact game class analysis entire.",
+        "bio": "Benefit run reality body security officer experience. Discussion worker can show. Citizen majority audience single purpose past tell."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
