@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Parker",
+    "age": 28,
+    "address": {
+        "street": "David Lights",
+        "city": "West Robert",
+        "state": "Maryland",
+        "zip": "81360"
+    },
+    "contact": {
+        "phone": "708-868-4424x78415",
+        "servicePhone": "800398899"
+    },
+    "birthday": "1997-11-02",
+    "ip": "96.164.246.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself resource across relationship page pressure get. Morning sign data figure in list attention.\nSingle lay suggest item someone return. Against discuss relationship total ever despite account.",
+        "bio": "Ground far black vote. Road baby statement toward.\nInvestment stay soon establish rest place why word. Major behavior spring partner another. Kind behind significant weight little try."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
