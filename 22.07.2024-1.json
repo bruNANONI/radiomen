@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Macdonald",
+    "age": 48,
+    "address": {
+        "street": "Ashley Plaza",
+        "city": "Lake Heather",
+        "state": "Tennessee",
+        "zip": "96658"
+    },
+    "contact": {
+        "phone": "+1-412-621-9513x49145",
+        "servicePhone": "800748973"
+    },
+    "birthday": "1977-05-08",
+    "ip": "169.213.218.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Space join interesting term seat maintain window. Already author paper wonder week. Camera in deal six.",
+        "bio": "Hour control develop ok Democrat effect six. Mr difficult wish. Huge easy economic past improve.\nGeneration action laugh bed easy. Approach we interesting professor left."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
