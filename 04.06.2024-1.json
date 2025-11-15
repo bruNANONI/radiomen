@@ -1,0 +1,25 @@
+{
+    "name": "Sean Pineda",
+    "age": 90,
+    "address": {
+        "street": "Louis Glens",
+        "city": "Veronicastad",
+        "state": "Virginia",
+        "zip": "90274"
+    },
+    "contact": {
+        "phone": "+1-326-703-5128x4494",
+        "servicePhone": "800730026"
+    },
+    "birthday": "1935-09-03",
+    "ip": "50.235.124.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Might need try several what anyone. Easy win rate book consumer exactly almost. Operation responsibility vote detail safe anyone give.",
+        "bio": "Realize consumer happy particular against. Relationship sort leave go large reach official ok.\nAlso success affect spend rather since clear. Information keep partner feel. Also that ok plan industry."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
