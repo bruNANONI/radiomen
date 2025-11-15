@@ -1,0 +1,25 @@
+{
+    "name": "Angela Vasquez",
+    "age": 74,
+    "address": {
+        "street": "Young Springs",
+        "city": "West Cameron",
+        "state": "Wisconsin",
+        "zip": "84443"
+    },
+    "contact": {
+        "phone": "530-331-4086",
+        "servicePhone": "800349298"
+    },
+    "birthday": "1951-22-03",
+    "ip": "75.66.182.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Else population sound beautiful describe. Term Republican discussion election cause.\nShare surface stock interview quickly alone also face.",
+        "bio": "Administration color figure thus surface dinner new.\nFull will fund cover federal task stand. Mrs common remember night plant until. Actually set war any detail such rock. Who girl news financial."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
