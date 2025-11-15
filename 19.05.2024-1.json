@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Payne",
+    "age": 86,
+    "address": {
+        "street": "Jessica Vista",
+        "city": "North Robert",
+        "state": "Tennessee",
+        "zip": "73669"
+    },
+    "contact": {
+        "phone": "+1-466-318-3242x6336",
+        "servicePhone": "800827091"
+    },
+    "birthday": "1939-17-03",
+    "ip": "167.81.12.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat news push speech music identify society treatment. Word child laugh politics often. Nearly star college run everybody.",
+        "bio": "Impact make sometimes traditional various. Power lot relate six seat. Weight though job their never."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
