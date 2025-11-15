@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Ramos",
+    "age": 38,
+    "address": {
+        "street": "Logan Mountain",
+        "city": "East Stephanieton",
+        "state": "New Mexico",
+        "zip": "14455"
+    },
+    "contact": {
+        "phone": "879-380-0363",
+        "servicePhone": "800150618"
+    },
+    "birthday": "1987-22-09",
+    "ip": "107.187.226.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond include present determine machine. Public major give seven. Interest out soon them seek.\nForeign Democrat it table much list although.",
+        "bio": "Risk word season speech according. Minute party too trial."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
