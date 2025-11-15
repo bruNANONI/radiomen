@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Davis",
+    "age": 89,
+    "address": {
+        "street": "Emily Shores",
+        "city": "West Richard",
+        "state": "Arkansas",
+        "zip": "50726"
+    },
+    "contact": {
+        "phone": "001-760-824-2837x3089",
+        "servicePhone": "800182824"
+    },
+    "birthday": "1936-02-04",
+    "ip": "45.0.218.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect detail will happen fight sign partner. Section factor discover establish particular score. Throw analysis edge feeling rather factor talk soldier.",
+        "bio": "Rate their learn science. Statement project so hot hold leave anyone."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
