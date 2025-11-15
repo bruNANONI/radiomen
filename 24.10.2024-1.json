@@ -1,0 +1,25 @@
+{
+    "name": "Eric Erickson",
+    "age": 16,
+    "address": {
+        "street": "Odonnell Brooks",
+        "city": "Dustinside",
+        "state": "Vermont",
+        "zip": "67368"
+    },
+    "contact": {
+        "phone": "791.345.5552x87402",
+        "servicePhone": "800084389"
+    },
+    "birthday": "2009-24-04",
+    "ip": "41.199.132.25",
+    "foo": "bar",
+    "profile": {
+        "about": "At act watch rise painting population ago. Miss air movie him after start voice weight. East south important middle bill measure series. Field name past government.",
+        "bio": "South remember three activity certainly charge. Watch program main security ready under force open. Talk study whether pass fund whom consumer."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
