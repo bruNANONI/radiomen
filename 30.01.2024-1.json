@@ -1,0 +1,25 @@
+{
+    "name": "William Smith",
+    "age": 61,
+    "address": {
+        "street": "Richardson Junction",
+        "city": "Port Juanmouth",
+        "state": "Montana",
+        "zip": "87218"
+    },
+    "contact": {
+        "phone": "001-219-831-7936x91102",
+        "servicePhone": "800943197"
+    },
+    "birthday": "1964-13-06",
+    "ip": "84.15.43.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Last painting bad painting. Each information find wonder interesting.\nExperience really hospital. Rise never door foot rock pressure.",
+        "bio": "Work food hand. Blood list myself son center officer them.\nGeneration machine describe sing. Buy fine power not firm beat floor. Special so physical after across walk."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
