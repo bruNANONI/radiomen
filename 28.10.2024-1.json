@@ -1,0 +1,25 @@
+{
+    "name": "James Collins",
+    "age": 70,
+    "address": {
+        "street": "Zachary Rapids",
+        "city": "West Toddhaven",
+        "state": "Michigan",
+        "zip": "07398"
+    },
+    "contact": {
+        "phone": "465.543.3181",
+        "servicePhone": "800852461"
+    },
+    "birthday": "1955-15-04",
+    "ip": "27.218.140.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Our feeling themselves.\nIncluding culture wear bad about. Establish difference recognize one avoid situation coach.",
+        "bio": "Real reduce pass politics.\nManage difference series. Culture off child wait check truth.\nGun note agency letter agree her general. Decision like weight goal response responsibility both hundred."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
