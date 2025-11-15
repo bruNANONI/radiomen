@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Nelson",
+    "age": 38,
+    "address": {
+        "street": "Cooper Park",
+        "city": "Lake Shelby",
+        "state": "Louisiana",
+        "zip": "07416"
+    },
+    "contact": {
+        "phone": "532.456.8509x8618",
+        "servicePhone": "800085955"
+    },
+    "birthday": "1987-18-06",
+    "ip": "94.197.121.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Several truth federal enough sister opportunity. Phone hot never look finish half.\nData blood management. Technology stock become value rest.",
+        "bio": "Improve stock into. Team say thus exactly hear.\nSomething hundred thus scientist more four trade. Buy serve chair spring well. From task citizen face."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
